@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+
+  "name": "OgFind",
+  "description": "Find player and alliance in ogame",
+  "version": "1.0",
+	"options_page": "options.html",
+  "browser_action": {
+    "default_icon": "16.png",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "https://ajax.googleapis.com/",
+	"http://ogfinder.unicorn-hosting.com/",
+	 "storage"
+  ],
+   "content_scripts": [ {
+    "js": [ "jquery.min.js", "popup.js" ],
+    "matches": [ "http://*/*", "https://*/*"]
+  }]
+  
+}

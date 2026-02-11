@@ -1,0 +1,52 @@
+/*
+ * Globals
+ */
+
+/* Links */
+a,
+a:focus,
+a:hover {
+  color: #fff;
+}
+
+/* Custom default button */
+.btn-default,
+.btn-default:hover,
+.btn-default:focus {
+  color: #333;
+  text-shadow: none; /* Prevent inheritence from `body` */
+  background-color: #fff;
+  border: 1px solid #fff;
+}
+
+
+.planets {
+	line-height: 30px;
+	font-size:12px;
+    list-style-type: none; /* on annule la puce par défaut */
+    background-image: url(hearth.png); /* on affiche l'image souhaitée */
+    background-repeat: no-repeat; /* on annule la répétition par défaut */
+    background-position: left center; /* on positionne où l'on veut */
+    padding-left: 30px; /* pour éviter la superposition du contenu */
+}
+
+.info {
+font-size:14px;
+}
+
+
+/*
+ * Base structure
+ */
+
+html,
+body {
+  height: 100%;
+  background-color: #333;
+}
+body {
+heigh:100%;
+  color: #fff;
+  font-size:18px;
+  text-shadow: 0 1px 3px rgba(0,0,0,.5);
+}
